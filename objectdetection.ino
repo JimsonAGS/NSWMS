@@ -2,8 +2,7 @@
 #include <WiFi.h>
 #include <esp32cam.h>
  
-const char* WIFI_SSID = "ssid";
-const char* WIFI_PASS = "password";
+#include "secrets.h"
  
 WebServer server(80);
  

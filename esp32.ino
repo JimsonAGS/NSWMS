@@ -7,8 +7,6 @@
 
 #define SMTP_PORT esp_mail_smtp_port_587
 
-#define AUTHOR_EMAIL "esp32mailsys@gmail.com"
-#define AUTHOR_PASSWORD "crvsevkohtxlfqte"
 
 SMTPSession smtp;
 
@@ -91,7 +89,7 @@ void alert()
   
 
  
-  smtp.debug(1);
+  smtp.debug(0);
 
   /* Set the callback function to get the sending results */
   smtp.callback(smtpCallback);
@@ -118,7 +116,7 @@ void alert()
   message.sender.name = F("ESP Alert mail");
   message.sender.email = AUTHOR_EMAIL;
   message.subject = F("Alert meassage");
-  message.addRecipient(F("goodboy"), F("jimson.ags@gmail.com"));
+  message.addRecipient(F("Operator"), ALERT_EMAIL);
 
   String textMsg = "There was a problem in ur device please check";
   message.text.content = textMsg;
@@ -135,15 +133,12 @@ void alert()
   
   message.priority = esp_mail_smtp_priority::esp_mail_smtp_priority_low;
 
-  // message.response.reply_to = "someone@somemail.com";
-  // message.response.return_path = "someone@somemail.com";
 
 
    
   // message.response.notify = esp_mail_smtp_notify_success | esp_mail_smtp_notify_failure | esp_mail_smtp_notify_delay;
 
   /* Set the custom message header */
-  message.addHeader(F("Message-ID: <abcde.fghij@gmail.com>"));
 
   // For Root CA certificate verification (ESP8266 and ESP32 only)
   // session.certificate.cert_data = rootCACert;
