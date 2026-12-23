@@ -38,3 +38,7 @@ Each sketch has a separate setup and loop. Copy each into its own Arduino sketch
 ![Screenshot (26)](https://user-images.githubusercontent.com/99163376/165548692-51f49230-2f06-421f-9d04-5b41cf62ac95.png)
 
 ![nswms](https://user-images.githubusercontent.com/99163376/170437369-8aad02bc-422e-4eb6-96dd-ef23343b25ee.jpg)
+
+## License
+
+The original source code and documentation are available under the [MIT License](LICENSE). This grant excludes media, presentations and third-party materials. Third-party components retain their own licenses.
